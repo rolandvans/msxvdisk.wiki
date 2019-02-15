@@ -7,6 +7,10 @@ This driver translates all sector r/w commands and sends them via the joystick p
 The Arduino requests the data from the PC/Laptop that is connected to the Arduino via a 'high speed' 1Mbps connection.
 Here a small Python program reads/writes sectors to a disk image.
 
-
-
 Currently, it only works for a specific type of MSX, the NMS8245; but that should change.
+
+Plenty of work todo:
+-add TAPE output to Arduino so the driver software can be loaded with a tape load command bload"cas:"
+-add SD card to make it a stand-alone solution
+-display to show current status and selected disk/file/image
+-
