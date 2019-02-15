@@ -9,7 +9,7 @@ Here a small Python program reads/writes sectors to a disk image.
 
 Currently, it only works for a specific type of MSX, the NMS8245; but that should change.
 
-Plenty of work todo:
+Plenty of work to do:
 -add TAPE output to Arduino so the driver software can be loaded with a tape load command bload"cas:"
 -add SD card to make it a stand-alone solution
 -display to show current status and selected disk/file/image
